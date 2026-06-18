@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Runtime data (keep your contacts and outputs out of git)
+uploads/
+outputs/
+checkpoints/
+*_checkpoint.json
+enrichment_checkpoint.json
+
+# OS
+.DS_Store
